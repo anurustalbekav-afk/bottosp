@@ -1,0 +1,31 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+*.egg-info/
+.venv/
+venv/
+env/
+
+# Local config / secrets
+.env
+*.db
+*.sqlite
+*.sqlite3
+
+# Build artifacts
+build/
+dist/
+data/builds/
+data/tmp/
+
+# IDE
+.idea/
+.vscode/
+*.swp
+
+# OS
+.DS_Store
+Thumbs.db

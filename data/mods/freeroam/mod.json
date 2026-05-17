@@ -1,0 +1,9 @@
+{
+  "slug": "freeroam",
+  "title": "Freeroam Pro",
+  "price": 499.0,
+  "currency": "RUB",
+  "description": "Готовый freeroam: машины, телепорты, простая админка. Идеальный старт для нового сервера.",
+  "entry": "gamemode.pwn",
+  "enabled": true
+}
